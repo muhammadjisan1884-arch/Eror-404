@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sumaiya ❤️ - Page 4</title>
+    <style>
+        body { text-align: center; font-family: Arial, sans-serif; background: linear-gradient(to right, #ff758c, #ff7eb3); color: white; margin: 0; overflow-x: hidden; }
+        h1 { margin-top: 40px; font-size: 36px; text-shadow: 2px 2px 8px #ff0000;}
+        img { width: 300px; height: 350px; border-radius: 20px; object-fit: cover; margin-top: 30px; box-shadow: 0 0 25px rgba(0,0,0,0.5); transition: transform 0.5s;}
+        img:hover { transform: scale(1.05);}
+        #message { font-size: 22px; margin-top: 25px; white-space: pre-line; display:inline-block; border-right:2px solid white; overflow:hidden;}
+        button { margin-top: 25px; padding: 12px 25px; font-size: 16px; border: none; border-radius: 10px; background: red; color: white; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.3); transition: 0.3s;}
+        button:hover { transform: scale(1.1); background:#ff4b6e;}
+        .heart { position: fixed; font-size: 25px; color:red; animation: fall 3s linear infinite;}
+        @keyframes fall {0%{transform:translateY(0) rotate(0deg);opacity:1;}100%{transform:translateY(100vh) rotate(360deg);opacity:0;}}
+        @media screen and (max-width: 500px){ img{width:200px;height:250px;} h1{font-size:28px;} #message{font-size:18px;}}
+    </style>
+</head>
+<body>
+
+<h1>Sumaiya 💖</h1>
+<img src="pik4.jpg" alt="Our Memory">
+<p id="message"></p>
+<br>
+<button onclick="nextPage()">Next ➡</button>
+
+<script>
+let message = "Tumi amar praner alo 🌟\nTomar sathe thaka amar jonno sopner moto 💕\nAmi tomake shobshomoy bhalobashi ❤️";
+let p = document.getElementById("message");
+let index=0;
+
+function typeEffect(){ if(index<message.length){ p.textContent += message.charAt(index); index++; setTimeout(typeEffect,50); } }
+typeEffect();
+
+function createHeart(){ let heart=document.createElement('div'); heart.className='heart'; heart.style.left=Math.random()*window.innerWidth+'px'; heart.innerHTML='❤️'; document.body.appendChild(heart); setTimeout(()=>{heart.remove();},3000);}
+setInterval(createHeart,400);
+
+function nextPage(){ window.location.href='index5.html'; }
+</script>
+
+</body>
+</html>
